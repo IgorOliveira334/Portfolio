@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Portfólio de Igor Oliveira - Desenvolvimento Web e Sistemas.">
+
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="shortcut icon" href="./icon.svg" type="image/svg+xml">
+
+  <title>Igor Oliveira | Portfólio</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <div class="background-effects" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="grid-background"></span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-icon">✓</span>
+    <span id="toast-message">Mensagem</span>
+  </div>
+
+  <header class="header" id="inicio">
+
+    <nav class="navbar">
+
+      <a href="#inicio" class="logo" aria-label="Voltar ao início">
+        <span>&lt;</span>IO<span>/&gt;</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </div>
+
+      <button class="theme-button" id="theme-button" type="button" aria-label="Alterar tema">
+        <span id="theme-icon">☀</span>
+      </button>
+
+    </nav>
+
+    <div class="hero">
+
+      <div class="hero-content">
+
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Disponível para aprender e criar
+        </div>
+
+        <p class="hero-small">OLÁ, EU SOU</p>
+
+        <h1>
+          Igor
+          <span>Oliveira</span>
+        </h1>
+
+        <div class="typing-container">
+          <span>Eu sou </span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          Desenvolvedor em formação, construindo projetos
+          para transformar conhecimento em experiências
+          reais através da tecnologia.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#projetos" class="button button-primary">
+            Ver projetos
+            <span>↓</span>
+          </a>
+
+          <a href="#contato" class="button button-secondary">
+            Entrar em contato
+          </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+          <div class="stat">
+            <strong>04+</strong>
+            <span>Projetos</span>
+          </div>
+
+          <div class="stat">
+            <strong>10+</strong>
+            <span>Tecnologias</span>
+          </div>
+
+          <div class="stat">
+            <strong>∞</strong>
+            <span>Vontade de aprender</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <a href="#sobre" class="scroll-indicator" aria-label="Rolar para baixo">
+        <span>SCROLL</span>
+        <span class="scroll-arrow">↓</span>
+      </a>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section id="sobre" class="section reveal">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-number">01 — SOBRE</span>
+
+          <h2>
+            Conheça um pouco
+            <span>de mim.</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-text">
+
+          <p class="highlight-text">
+            Estou construindo minha jornada na programação
+            através de projetos, estudos e muita prática.
+          </p>
+
+          <p>
+            Sou estudante de programação e estou desenvolvendo
+            meus conhecimentos em desenvolvimento web e sistemas.
+            Meu objetivo é transformar cada projeto em uma
+            oportunidade para aprender algo novo.
+          </p>
+
+          <p>
+            Atualmente estudo tecnologias como HTML, CSS,
+            JavaScript, PHP, MySQL, MVC, POO, Python,
+            TypeScript e Angular.
+          </p>
+
+          <div class="about-actions">
+            <button class="copy-button" id="copy-button" type="button">
+              <span>⧉</span>
+              Copiar apresentação
+            </button>
+          </div>
+
+        </div>
+
+        <div class="about-visual">
+
+          <div class="code-window">
+
+            <div class="window-header">
+
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <span>portfolio.js</span>
+
+            </div>
+
+            <div class="code-content">
+
+              <p>
+                <span class="code-purple">const</span>
+                developer =
+                <span class="code-yellow">{</span>
+              </p>
+
+              <p class="indent">
+                nome:
+                <span class="code-green">
+                  "Igor Oliveira"
+                </span>,
+              </p>
+
+              <p class="indent">
+                foco:
+                <span class="code-green">
+                  "Desenvolvimento"
+                </span>,
+              </p>
+
+              <p class="indent">
+                aprendendo:
+                <span class="code-green">
+                  true
+                </span>,
+              </p>
+
+              <p class="indent">
+                vontade:
+                <span class="code-number">
+                  100
+                </span>
+              </p>
+
+              <p>
+                <span class="code-yellow">};</span>
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="habilidades" class="section reveal">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-number">02 — HABILIDADES</span>
+
+          <h2>
+            Tecnologias que
+            <span>estudo.</span>
+          </h2>
+        </div>
+
+      </div>
+
+      <p class="section-intro">
+        Conhecimentos que estou desenvolvendo através de
+        cursos, estudos e projetos práticos.
+      </p>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <div class="skill-icon">&lt;/&gt;</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>HTML</h3>
+              <span>90%</span>
+            </div>
+
+            <p>Estrutura e semântica web.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 90%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">#</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>CSS</h3>
+              <span>85%</span>
+            </div>
+
+            <p>Layouts, estilos e responsividade.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 85%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">JS</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>JavaScript</h3>
+              <span>70%</span>
+            </div>
+
+            <p>Interatividade e lógica.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 70%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">PHP</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>PHP</h3>
+              <span>65%</span>
+            </div>
+
+            <p>Desenvolvimento de sistemas.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 65%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">DB</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>MySQL</h3>
+              <span>65%</span>
+            </div>
+
+            <p>Banco de dados e consultas.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 65%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">OOP</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>MVC & POO</h3>
+              <span>60%</span>
+            </div>
+
+            <p>Arquitetura e organização de sistemas.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 60%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">PY</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>Python</h3>
+              <span>60%</span>
+            </div>
+
+            <p>Programação e manipulação de dados.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 60%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">TS</div>
+
+          <div class="skill-info">
+            <div class="skill-title">
+              <h3>TypeScript</h3>
+              <span>50%</span>
+            </div>
+
+            <p>Desenvolvimento de aplicações.</p>
+
+            <div class="skill-bar">
+              <span style="--skill: 50%"></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section id="projetos" class="section reveal">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-number">03 — PROJETOS</span>
+
+          <h2>
+            O que estou
+            <span>construindo.</span>
+          </h2>
+        </div>
+
+      </div>
+
+      <p class="section-intro">
+        Projetos são a melhor maneira de transformar estudo
+        em experiência.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- LIVRARIA -->
+        <article class="project-card">
+
+          <div class="project-image">
+            <div class="project-code">
+              <span>01</span>
+              <strong>LIVRARIA</strong>
+              <strong>UNIVERSAL</strong>
+              <small>PHP • MYSQL • MVC • POO</small>
+            </div>
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-meta">
+              <span>PROJETO REAL</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Livraria Universal</h3>
+
+            <p>
+              Sistema de gestão para livrarias desenvolvido
+              para praticar programação, banco de dados e
+              desenvolvimento de sistemas.
+            </p>
+
+            <div class="tags">
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>MVC</span>
+              <span>POO</span>
+            </div>
+
+            <a href="https://github.com/IgorOliveira334/Livraria-Universal/tree/main/livraria-mvc-php-main"
+              target="_blank" rel="noopener noreferrer" class="project-button">
+              <span>Ver projeto</span>
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- DUST IN THE WIND -->
+        <article class="project-card">
+
+          <div class="project-image">
+            <div class="project-code">
+              <span>02</span>
+              <strong>DUST</strong>
+              <strong>IN THE WIND</strong>
+              <small>IONIC • ANGULAR • TYPESCRIPT</small>
+            </div>
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-meta">
+              <span>APLICAÇÃO MOBILE</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Dust in the Wind</h3>
+
+            <p>
+              Aplicativo híbrido multiplataforma com notícias,
+              placares de jogos, autenticação, APIs e chatbot
+              com inteligência artificial voltado para futebol.
+            </p>
+
+            <div class="tags">
+              <span>Ionic</span>
+              <span>Angular</span>
+              <span>TypeScript</span>
+              <span>SCSS</span>
+              <span>IA</span>
+            </div>
+
+            <a href="https://github.com/IgorOliveira334/Dust-in-the-Wind" target="_blank" rel="noopener noreferrer"
+              class="project-button">
+              <span>Ver projeto</span>
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- SITE DE ESTÁGIO -->
+        <article class="project-card">
+
+          <div class="project-image">
+            <div class="project-code">
+              <span>03</span>
+              <strong>ESTÁGIO</strong>
+              <strong>LOCALSTORAGE</strong>
+              <small>HTML • CSS • JAVASCRIPT</small>
+            </div>
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-meta">
+              <span>APLICAÇÃO WEB</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Site de Estágio</h3>
+
+            <p>
+              Aplicação web para gerenciamento de vagas de
+              estágio utilizando armazenamento de dados
+              diretamente no navegador com LocalStorage.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>LocalStorage</span>
+            </div>
+
+            <a href="https://github.com/IgorOliveira334/site-estagio-LocalStorage" target="_blank"
+              rel="noopener noreferrer" class="project-button">
+              <span>Ver projeto</span>
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- SMART OFFICE -->
+        <article class="project-card">
+
+          <div class="project-image">
+            <div class="project-code">
+              <span>04</span>
+              <strong>SMART</strong>
+              <strong>OFFICE</strong>
+              <small>PYTHON • CSV • DADOS</small>
+            </div>
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-meta">
+              <span>PROJETO PYTHON</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Smart Office</h3>
+
+            <p>
+              Sistema de simulação de escritório inteligente
+              desenvolvido em Python com manipulação e
+              armazenamento de dados em arquivos CSV.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>CSV</span>
+              <span>Dados</span>
+            </div>
+
+            <a href="https://github.com/IgorOliveira334/smart-office" target="_blank" rel="noopener noreferrer"
+              class="project-button">
+              <span>Ver projeto</span>
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section id="contato" class="section reveal">
+
+      <div class="contact-container">
+
+        <span class="section-number">04 — CONTATO</span>
+
+        <h2>
+          Vamos construir
+          <span>algo incrível?</span>
+        </h2>
+
+        <p>
+          Acompanhe meus projetos, minha evolução e
+          meus próximos passos na programação.
+        </p>
+
+        <div class="contact-buttons">
+
+          <a href="https://github.com/IgorOliveira334" target="_blank" rel="noopener noreferrer" class="contact-button">
+            <span>GitHub</span>
+            <span>↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/igor-oliveira-15b949320/" target="_blank" rel="noopener noreferrer"
+            class="contact-button">
+            <span>LinkedIn</span>
+            <span>↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+    <div class="footer-logo">&lt;IO/&gt;</div>
+
+    <p>
+      © <span id="year"></span> Igor Oliveira.
+    </p>
+
+    <p>
+      Feito com HTML, CSS e JavaScript.
+    </p>
+
+  </footer>
+
+  <button id="top-button" class="top-button" type="button" aria-label="Voltar ao topo">
+    ↑
+  </button>
+
+  <script src="./script.js"></script>
+
+</body>
+
+</html>
