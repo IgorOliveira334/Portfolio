@@ -13,7 +13,7 @@ Meu portfólio pessoal desenvolvido para apresentar meus conhecimentos, projetos
 * JavaScript
 * PHP
 * MySQL
-* Git e GitHub
+* GitHub
 
 ## ✨ Funcionalidades
 
