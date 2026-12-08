@@ -1,20 +1,12 @@
-# Igor Oliveira — Portfólio
+# Portfólio — Igor Oliveira
 
-Portfólio pessoal desenvolvido para apresentar minha trajetória em tecnologia, meus projetos e minhas habilidades em desenvolvimento web.
+Portfólio pessoal desenvolvido para apresentar minha formação, meus conhecimentos em desenvolvimento web e projetos publicados no GitHub.
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho interesse em desenvolvimento Front-End, criação de interfaces responsivas e construção de experiências digitais.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
-
----
+Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho foco em **desenvolvimento Front-End**, utilizando principalmente HTML, CSS e JavaScript.
 
 ## Sobre o projeto
 
-Este projeto foi criado para reunir em um só lugar minha apresentação profissional, tecnologias estudadas e projetos publicados no GitHub. A proposta é oferecer uma navegação simples, uma identidade visual consistente e acesso rápido às principais informações.
+O portfólio reúne minha apresentação profissional, tecnologias utilizadas e projetos. A proposta é oferecer uma navegação simples, responsiva e acessível, facilitando o acesso às principais informações.
 
 ## Funcionalidades
 
@@ -24,8 +16,9 @@ Este projeto foi criado para reunir em um só lugar minha apresentação profiss
 - Efeito de texto digitando na apresentação.
 - Animações e elementos visuais.
 - Cards para apresentar projetos.
-- Botão para copiar a apresentação.
-- Indicador de progresso da página e botão para voltar ao topo.
+- Recurso para copiar texto de apresentação.
+- Indicador de progresso da página.
+- Botão para voltar ao topo.
 - Links para GitHub e LinkedIn.
 
 ## Tecnologias
@@ -34,7 +27,7 @@ Este projeto foi criado para reunir em um só lugar minha apresentação profiss
 | --- | --- |
 | HTML5 | Estrutura e organização do conteúdo |
 | CSS3 | Layout, responsividade, temas e animações |
-| JavaScript | Interações, navegação e funcionalidades da interface |
+| JavaScript | Interações e funcionalidades da interface |
 
 ## Estrutura do projeto
 
@@ -51,7 +44,7 @@ Portfolio/
 
 Não é necessário instalar dependências para visualizar a versão atual.
 
-1. Faça o clone do repositório:
+1. Clone o repositório:
 
    ```bash
    git clone https://github.com/IgorOliveira334/Portfolio.git
@@ -67,28 +60,21 @@ Não é necessário instalar dependências para visualizar a versão atual.
 
 Também é possível abrir a pasta no Visual Studio Code e utilizar uma extensão de servidor local, como Live Server.
 
-## Projetos apresentados
-
-O portfólio reúne links para outros projetos do meu GitHub, incluindo aplicações web, projetos com PHP e uma aplicação mobile desenvolvida com Ionic e Angular.
+## Outros projetos
 
 - [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind)
 - [Livraria Universal](https://github.com/IgorOliveira334/Livraria-Universal)
-- [Site Estágio — LocalStorage](https://github.com/IgorOliveira334/site-estagio-LocalStorage)
+- [Portal de Vagas de Estágio](https://github.com/IgorOliveira334/site-estagio-LocalStorage)
 - [Smart Office](https://github.com/IgorOliveira334/smart-office)
 
-## Próximas melhorias
+## Melhorias futuras
 
-- Aprimorar continuamente a acessibilidade e a experiência de navegação.
-- Adicionar imagens de demonstração e link para a versão publicada, quando disponível.
-- Revisar e atualizar os projetos apresentados conforme sua evolução.
+- Adicionar capturas de tela das páginas e dos projetos.
+- Disponibilizar o endereço da versão publicada, quando houver.
+- Continuar aprimorando acessibilidade, desempenho e experiência de navegação.
 
 ## Contato
 
-- **GitHub:** [github.com/IgorOliveira334](https://github.com/IgorOliveira334)
+- **GitHub:** [IgorOliveira334](https://github.com/IgorOliveira334)
 - **LinkedIn:** [Perfil profissional](https://www.linkedin.com/in/igor-oliveira-15b949320/)
-
----
-
-<p align="center">
-  Desenvolvido por <strong>Igor Oliveira</strong>
-</p>
+- **E-mail:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
