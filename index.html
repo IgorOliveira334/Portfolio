@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -5,19 +6,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Portfólio de Igor Oliveira - Desenvolvimento Web e Sistemas.">
+  <meta name="description" content="Portfólio de Igor Oliveira, formado em Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento Front-End e projetos web.">
 
   <meta name="theme-color" content="#0a0a0a">
 
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="shortcut icon" href="./icon.svg" type="image/svg+xml">
 
-  <title>Igor Oliveira | Portfólio</title>
+  <title>Igor Oliveira | Desenvolvedor Front-End</title>
 
   <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
   <div class="progress-bar" id="progress-bar"></div>
 
@@ -34,13 +37,13 @@
 
   <header class="header" id="inicio">
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegação principal">
 
-      <a href="#inicio" class="logo" aria-label="Voltar ao início">
+      <a href="#inicio" class="logo" aria-label="Igor Oliveira - início">
         <span>&lt;</span>IO<span>/&gt;</span>
       </a>
 
-      <button class="menu-button" id="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <button class="menu-button" id="menu-button" type="button" aria-label="Abrir menu" aria-controls="nav-menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -54,7 +57,7 @@
       </div>
 
       <button class="theme-button" id="theme-button" type="button" aria-label="Alterar tema">
-        <span id="theme-icon">☀</span>
+        <span id="theme-icon" aria-hidden="true">☀</span>
       </button>
 
     </nav>
@@ -65,7 +68,7 @@
 
         <div class="status-badge">
           <span class="status-dot"></span>
-          Disponível para aprender e criar
+          Formado em ADS • Foco em Front-End
         </div>
 
         <p class="hero-small">OLÁ, EU SOU</p>
@@ -78,20 +81,21 @@
         <div class="typing-container">
           <span>Eu sou </span>
           <span class="typing-text" id="typing-text"></span>
-          <span class="typing-cursor">|</span>
+          <span class="typing-cursor" aria-hidden="true">|</span>
         </div>
 
         <p class="hero-description">
-          Desenvolvedor em formação, construindo projetos
-          para transformar conhecimento em experiências
-          reais através da tecnologia.
+          Sou formado em Análise e Desenvolvimento de Sistemas
+          e estou direcionando minha carreira para o Front-End.
+          Desenvolvo projetos práticos para transformar
+          conhecimento em experiências digitais.
         </p>
 
         <div class="hero-buttons">
 
           <a href="#projetos" class="button button-primary">
             Ver projetos
-            <span>↓</span>
+            <span aria-hidden="true">↓</span>
           </a>
 
           <a href="#contato" class="button button-secondary">
@@ -121,16 +125,16 @@
 
       </div>
 
-      <a href="#sobre" class="scroll-indicator" aria-label="Rolar para baixo">
+      <a href="#sobre" class="scroll-indicator" aria-label="Ir para a seção sobre">
         <span>SCROLL</span>
-        <span class="scroll-arrow">↓</span>
+        <span class="scroll-arrow" aria-hidden="true">↓</span>
       </a>
 
     </div>
 
   </header>
 
-  <main>
+  <main id="conteudo" tabindex="-1">
 
     <section id="sobre" class="section reveal">
 
@@ -150,26 +154,35 @@
         <div class="about-text">
 
           <p class="highlight-text">
-            Estou construindo minha jornada na programação
-            através de projetos, estudos e muita prática.
+            Formado em Análise e Desenvolvimento de Sistemas,
+            com foco em desenvolvimento Front-End e evolução
+            constante na programação.
           </p>
 
           <p>
-            Sou estudante de programação e estou desenvolvendo
-            meus conhecimentos em desenvolvimento web e sistemas.
-            Meu objetivo é transformar cada projeto em uma
-            oportunidade para aprender algo novo.
+            Sou formado em Análise e Desenvolvimento de Sistemas
+            (ADS) e estou direcionando minha carreira para o
+            desenvolvimento Front-End. Tenho conhecimentos em
+            HTML e CSS e estou aprofundando meus estudos em
+            JavaScript.
           </p>
 
           <p>
-            Atualmente estudo tecnologias como HTML, CSS,
-            JavaScript, PHP, MySQL, MVC, POO, Python,
-            TypeScript e Angular.
+            Também tive contato com tecnologias como PHP,
+            MySQL, MVC, POO, Python, TypeScript e Angular,
+            aplicando conhecimentos em projetos práticos
+            e acadêmicos.
+          </p>
+
+          <p>
+            Meu objetivo é continuar evoluindo como
+            desenvolvedor, criando aplicações funcionais,
+            acessíveis e com boas experiências para os usuários.
           </p>
 
           <div class="about-actions">
             <button class="copy-button" id="copy-button" type="button">
-              <span>⧉</span>
+              <span aria-hidden="true">⧉</span>
               Copiar apresentação
             </button>
           </div>
@@ -208,23 +221,30 @@
               </p>
 
               <p class="indent">
+                formacao:
+                <span class="code-green">
+                  "ADS"
+                </span>,
+              </p>
+
+              <p class="indent">
                 foco:
                 <span class="code-green">
-                  "Desenvolvimento"
+                  "Front-End"
                 </span>,
               </p>
 
               <p class="indent">
-                aprendendo:
+                estudando:
                 <span class="code-green">
-                  true
+                  "JavaScript"
                 </span>,
               </p>
 
               <p class="indent">
-                vontade:
+                projetos:
                 <span class="code-number">
-                  100
+                  4
                 </span>
               </p>
 
@@ -251,15 +271,16 @@
 
           <h2>
             Tecnologias que
-            <span>estudo.</span>
+            <span>conheço e estudo.</span>
           </h2>
         </div>
 
       </div>
 
       <p class="section-intro">
-        Conhecimentos que estou desenvolvendo através de
-        cursos, estudos e projetos práticos.
+        Tecnologias e conceitos com os quais tive contato
+        durante minha formação, estudos e desenvolvimento
+        de projetos práticos.
       </p>
 
       <div class="skills-grid">
@@ -270,14 +291,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>HTML</h3>
-              <span>90%</span>
             </div>
 
-            <p>Estrutura e semântica web.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 90%"></span>
-            </div>
+            <p>Estruturação de páginas e semântica web.</p>
           </div>
         </article>
 
@@ -287,14 +303,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>CSS</h3>
-              <span>85%</span>
             </div>
 
-            <p>Layouts, estilos e responsividade.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 85%"></span>
-            </div>
+            <p>Estilização, layouts e responsividade.</p>
           </div>
         </article>
 
@@ -304,14 +315,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>JavaScript</h3>
-              <span>70%</span>
             </div>
 
-            <p>Interatividade e lógica.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 70%"></span>
-            </div>
+            <p>Estudando lógica de programação e interatividade.</p>
           </div>
         </article>
 
@@ -321,14 +327,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>PHP</h3>
-              <span>65%</span>
             </div>
 
-            <p>Desenvolvimento de sistemas.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 65%"></span>
-            </div>
+            <p>Desenvolvimento de funcionalidades para sistemas web.</p>
           </div>
         </article>
 
@@ -338,14 +339,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>MySQL</h3>
-              <span>65%</span>
             </div>
 
-            <p>Banco de dados e consultas.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 65%"></span>
-            </div>
+            <p>Banco de dados relacionais e consultas SQL.</p>
           </div>
         </article>
 
@@ -355,14 +351,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>MVC & POO</h3>
-              <span>60%</span>
             </div>
 
-            <p>Arquitetura e organização de sistemas.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 60%"></span>
-            </div>
+            <p>Organização de código e conceitos de orientação a objetos.</p>
           </div>
         </article>
 
@@ -372,14 +363,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>Python</h3>
-              <span>60%</span>
             </div>
 
-            <p>Programação e manipulação de dados.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 60%"></span>
-            </div>
+            <p>Fundamentos de programação e manipulação de dados.</p>
           </div>
         </article>
 
@@ -389,14 +375,9 @@
           <div class="skill-info">
             <div class="skill-title">
               <h3>TypeScript</h3>
-              <span>50%</span>
             </div>
 
-            <p>Desenvolvimento de aplicações.</p>
-
-            <div class="skill-bar">
-              <span style="--skill: 50%"></span>
-            </div>
+            <p>Tipagem e desenvolvimento de aplicações.</p>
           </div>
         </article>
 
@@ -420,13 +401,12 @@
       </div>
 
       <p class="section-intro">
-        Projetos são a melhor maneira de transformar estudo
-        em experiência.
+        Projetos que representam minha formação,
+        meus estudos e minha evolução na programação.
       </p>
 
       <div class="projects-grid">
 
-        <!-- LIVRARIA -->
         <article class="project-card">
 
           <div class="project-image">
@@ -463,14 +443,13 @@
             <a href="https://github.com/IgorOliveira334/Livraria-Universal/tree/main/livraria-mvc-php-main"
               target="_blank" rel="noopener noreferrer" class="project-button">
               <span>Ver projeto</span>
-              <span>↗</span>
+              <span aria-hidden="true">↗</span>
             </a>
 
           </div>
 
         </article>
 
-        <!-- DUST IN THE WIND -->
         <article class="project-card">
 
           <div class="project-image">
@@ -508,14 +487,13 @@
             <a href="https://github.com/IgorOliveira334/Dust-in-the-Wind" target="_blank" rel="noopener noreferrer"
               class="project-button">
               <span>Ver projeto</span>
-              <span>↗</span>
+              <span aria-hidden="true">↗</span>
             </a>
 
           </div>
 
         </article>
 
-        <!-- SITE DE ESTÁGIO -->
         <article class="project-card">
 
           <div class="project-image">
@@ -552,14 +530,13 @@
             <a href="https://github.com/IgorOliveira334/site-estagio-LocalStorage" target="_blank"
               rel="noopener noreferrer" class="project-button">
               <span>Ver projeto</span>
-              <span>↗</span>
+              <span aria-hidden="true">↗</span>
             </a>
 
           </div>
 
         </article>
 
-        <!-- SMART OFFICE -->
         <article class="project-card">
 
           <div class="project-image">
@@ -595,7 +572,7 @@
             <a href="https://github.com/IgorOliveira334/smart-office" target="_blank" rel="noopener noreferrer"
               class="project-button">
               <span>Ver projeto</span>
-              <span>↗</span>
+              <span aria-hidden="true">↗</span>
             </a>
 
           </div>
@@ -619,20 +596,20 @@
 
         <p>
           Acompanhe meus projetos, minha evolução e
-          meus próximos passos na programação.
+          meus próximos passos no desenvolvimento Front-End.
         </p>
 
         <div class="contact-buttons">
 
           <a href="https://github.com/IgorOliveira334" target="_blank" rel="noopener noreferrer" class="contact-button">
             <span>GitHub</span>
-            <span>↗</span>
+            <span aria-hidden="true">↗</span>
           </a>
 
           <a href="https://www.linkedin.com/in/igor-oliveira-15b949320/" target="_blank" rel="noopener noreferrer"
             class="contact-button">
             <span>LinkedIn</span>
-            <span>↗</span>
+            <span aria-hidden="true">↗</span>
           </a>
 
         </div>
