@@ -1,84 +1,79 @@
 # Portfólio — Igor Oliveira
 
-Portfólio pessoal desenvolvido para apresentar minha formação acadêmica, meus conhecimentos em desenvolvimento web e meus projetos.
+Portfólio pessoal desenvolvido com **HTML, CSS e JavaScript** para apresentar minha formação, meus conhecimentos, projetos e canais de contato.
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, com foco em **desenvolvimento Front-End**. Atualmente, continuo aprimorando meus conhecimentos em HTML, CSS e JavaScript, desenvolvendo projetos para colocar em prática o que aprendo.
+O site foi pensado como uma página responsiva, com navegação por seções e elementos interativos que ajudam o visitante a conhecer minha trajetória e explorar os repositórios.
 
-## Sobre o projeto
+## Sobre o site
 
-O portfólio foi desenvolvido para apresentar minha trajetória na área de tecnologia, minhas habilidades e projetos.
+O conteúdo apresenta minha formação em Análise e Desenvolvimento de Sistemas, meu foco em desenvolvimento Front-End e projetos práticos desenvolvidos com diferentes tecnologias.
 
-O objetivo é oferecer uma experiência de navegação simples, responsiva e acessível, permitindo que visitantes conheçam meu trabalho e entrem em contato.
+## Funcionalidades implementadas
 
-## Funcionalidades
-
-- Layout responsivo para diferentes tamanhos de tela.
+- Layout adaptável a diferentes tamanhos de tela.
+- Menu de navegação com comportamento para dispositivos móveis.
 - Alternância entre tema claro e escuro.
-- Menu de navegação adaptado para dispositivos móveis.
-- Efeito de digitação na apresentação.
+- Efeito de digitação na apresentação inicial.
 - Animações de entrada dos elementos.
-- Cards para apresentação dos projetos.
-- Recurso para copiar texto de apresentação.
+- Seção de habilidades e tecnologias.
+- Cards com links para os projetos do GitHub.
+- Ação para copiar o texto de apresentação.
 - Indicador de progresso da página.
-- Botão para voltar ao topo.
-- Navegação com suporte a teclado.
-- Preferência por movimento reduzido.
-- Links para GitHub e LinkedIn.
+- Botão para retornar ao topo.
+- Recursos de acessibilidade, incluindo navegação por teclado e respeito à preferência por movimento reduzido.
 
-## Tecnologias utilizadas
+## Tecnologias
 
 | Tecnologia | Utilização |
 | --- | --- |
-| HTML5 | Estrutura semântica e organização do conteúdo |
-| CSS3 | Estilização, responsividade, temas e animações |
-| JavaScript | Interatividade e funcionalidades da interface |
+| HTML5 | Estrutura semântica e conteúdo |
+| CSS3 | Layout, responsividade, temas e animações |
+| JavaScript | Menu, tema, efeitos e demais interações |
 
-## Estrutura do projeto
+## Estrutura de arquivos
 
 ```text
 Portfolio/
-├── index.html
-├── style.css
-├── script.js
-├── icon.svg
+├── index.html   # Conteúdo e estrutura da página
+├── style.css    # Estilos e responsividade
+├── script.js    # Comportamentos interativos
+├── icon.svg     # Ícone do site
 └── README.md
 ```
 
-## Como executar localmente
+## Executar localmente
 
-Não é necessário instalar dependências para visualizar o projeto.
+Não é necessário instalar dependências.
 
 1. Clone o repositório:
 
-```bash
-git clone https://github.com/IgorOliveira334/Portfolio.git
-```
+   ```bash
+   git clone https://github.com/IgorOliveira334/Portfolio.git
+   ```
 
-2. Entre na pasta:
+2. Acesse a pasta:
 
-```bash
-cd Portfolio
-```
+   ```bash
+   cd Portfolio
+   ```
 
-3. Abra o arquivo `index.html` no navegador.
+3. Abra `index.html` no navegador. Durante o desenvolvimento, também é possível utilizar o Live Server no Visual Studio Code.
 
-Também é possível abrir o projeto no Visual Studio Code e utilizar uma extensão como Live Server.
+## Projetos apresentados
 
-## Outros projetos
-
-- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind)
-- [Livraria Universal](https://github.com/IgorOliveira334/Livraria-Universal)
-- [Portal de Vagas de Estágio](https://github.com/IgorOliveira334/site-estagio-LocalStorage)
-- [Smart Office](https://github.com/IgorOliveira334/smart-office)
+- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — aplicação híbrida sobre futebol.
+- [Livraria Universal](https://github.com/IgorOliveira334/Livraria-Universal) — sistema web de livraria em PHP e MySQL.
+- [EstágioDev](https://github.com/IgorOliveira334/site-estagio-LocalStorage) — portal demonstrativo de vagas com armazenamento local.
+- [Smart Office](https://github.com/IgorOliveira334/smart-office) — simulação de sensores e dashboard em Python.
 
 ## Melhorias futuras
 
-- Adicionar capturas de tela do portfólio e dos projetos.
-- Disponibilizar o endereço da versão publicada.
-- Continuar aprimorando acessibilidade, desempenho e experiência de navegação.
+- Adicionar imagens reais das interfaces e dos projetos.
+- Publicar uma versão online e incluir seu endereço.
+- Continuar aprimorando acessibilidade, desempenho e conteúdo.
 
 ## Contato
 
 - **GitHub:** [IgorOliveira334](https://github.com/IgorOliveira334)
 - **LinkedIn:** [Perfil profissional](https://www.linkedin.com/in/igor-oliveira-15b949320/)
-- **E-mail:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
+- **E-mail:** [igor.oliveira7780@gmail.com](mailto:igor.oliveira7780@gmail.com)
